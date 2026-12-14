@@ -1,0 +1,105 @@
+/* Configuramos el cuerpo para que ocupe exactamente el 100% del alto de la pantalla */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* Evita el scroll general de la ventana */
+}
+
+/* Cabecera fija en la parte superior */
+header {
+    background-color: #0b192c;
+    color: #ffffff;
+    padding: 15px 20px;
+    text-align: center;
+    flex-shrink: 0; /* Impide que se encoja */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+}
+
+/* Menú fijo justo debajo de la cabecera */
+nav {
+    background-color: #1e3e62;
+    padding: 10px 0;
+    flex-shrink: 0; /* Impide que se encoja */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: #00d2ff;
+    text-decoration: underline;
+}
+
+/* Área central que ocupa el espacio restante y tiene su propio scroll */
+main {
+    flex: 1; /* Ocupa todo el espacio disponible entre el menú y el footer */
+    overflow-y: auto; /* Activa el desplazamiento vertical solo aquí */
+    padding: 20px;
+}
+
+/* Contenedor interno para mantener el texto centrado y con buen ancho */
+section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+/* Pie de página fijo en la parte inferior */
+footer {
+    text-align: center;
+    padding: 12px;
+    background-color: #0b192c;
+    color: #ffffff;
+    font-size: 14px;
+    flex-shrink: 0; /* Impide que se encoja */
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+}
+
+footer p {
+    margin: 0;
+}

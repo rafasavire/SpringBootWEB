@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Criptografía Postcuántica - Inicio</title>
+    <link rel="stylesheet" th:href="@{/css/estilos.css}">
+</head>
+<body>
+
+    <header>
+        <h1>Criptografía Postcuántica (PQC)</h1>
+        <p>Protegiendo la información del mañana frente a la computación cuántica</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a th:href="@{/}">Inicio</a></li>
+            <li><a th:href="@{/pantalla1}">Algoritmos y Métodos</a></li>
+            <li><a th:href="@{/pantalla2}">Estándares y Futuro</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>¿Qué es la criptografía postcuántica?</h2>
+            <p>La criptografía postcuántica se refiere a los algoritmos criptográficos (generalmente de clave pública) que se consideran seguros frente a un ataque realizado por un ordenador cuántico.</p>
+            
+            <img th:src="@{/imagenes/img1.webp}" alt="Representación visual de computación cuántica">
+
+            <h3>El problema actual</h3>
+            <p>Hoy en día, la seguridad de internet (banca, correos electrónicos, firmas digitales) depende de problemas matemáticos como la factorización de números primos grandes (RSA) o el logaritmo discreto (ECC). Aunque a un ordenador clásico le llevaría miles de años romperlos, un ordenador cuántico potente utilizando el <strong>algoritmo de Shor</strong> podría resolverlos en cuestión de horas o minutos.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Ejercicio 056_SpringBootWEB</p>
+    </footer>
+
+</body>
+</html>

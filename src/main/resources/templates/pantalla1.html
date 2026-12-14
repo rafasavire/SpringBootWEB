@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Criptografía Postcuántica - Algoritmos</title>
+    <link rel="stylesheet" th:href="@{/css/estilos.css}">
+</head>
+<body>
+
+    <header>
+        <h1>Criptografía Postcuántica (PQC)</h1>
+        <p>Familias matemáticas resistentes a ataques cuánticos</p>
+    </header>
+
+    <nav>
+        <ul>
+			<li><a th:href="@{/}">Inicio</a></li>
+			<li><a th:href="@{/pantalla1}">Algoritmos y Métodos</a></li>
+			<li><a th:href="@{/pantalla2}">Estándares y Futuro</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Principales enfoques matemáticos</h2>
+            <p>Para sustituir al cifrado tradicional, los investigadores han desarrollado nuevas técnicas basadas en problemas que incluso los ordenadores cuánticos encuentran extremadamente difíciles de resolver:</p>
+
+            <ul>
+                <li><strong>Criptografía basada en retículos (Lattices):</strong> Utiliza estructuras geométricas multidimensionales. Es la base de los algoritmos más rápidos y versátiles actuales.</li>
+                <li><strong>Criptografía basada en funciones hash:</strong> Se utiliza principalmente para firmas digitales y depende de la seguridad de las funciones resumen (como SHA-3).</li>
+                <li><strong>Criptografía basada en códigos:</strong> Emplea códigos correctores de errores (como el sistema McEliece) con claves muy grandes pero alta seguridad probada.</li>
+                <li><strong>Criptografía multivariante:</strong> Se basa en la dificultad de resolver sistemas de ecuaciones polinómicas de varias variables.</li>
+            </ul>
+
+            <img th:src="@{/imagenes/img2.webp}" alt="Código binario y seguridad informática">
+        </section>
+    </main>
+
+    <footer>
+        <p>Ejercicio 056_SpringBootWEB</p>
+    </footer>
+
+</body>
+</html>

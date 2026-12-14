@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Criptografía Postcuántica - Estándares</title>
+    <link rel="stylesheet" th:href="@{/css/estilos.css}">
+</head>
+<body>
+
+    <header>
+        <h1>Criptografía Postcuántica (PQC)</h1>
+        <p>Estandarización global y transición tecnológica</p>
+    </header>
+
+    <nav>
+        <ul>
+			<li><a th:href="@{/}">Inicio</a></li>
+			<li><a th:href="@{/pantalla1}">Algoritmos y Métodos</a></li>
+			<li><a th:href="@{/pantalla2}">Estándares y Futuro</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>El papel del NIST y los nuevos estándares</h2>
+            <p>El Instituto Nacional de Estándares y Tecnología de EE. UU. (NIST) lideró una iniciativa mundial para evaluar y seleccionar los algoritmos postcuánticos oficiales que reemplazarán a los protocolos actuales.</p>
+
+            <h3>Algoritmos destacados</h3>
+            <ul>
+                <li><strong>ML-KEM (anteriormente CRYSTALS-Kyber):</strong> Estándar principal para el cifrado general y el intercambio de claves en conexiones seguras.</li>
+                <li><strong>ML-DSA (anteriormente CRYSTALS-Dilithium):</strong> Estándar principal para la creación de firmas digitales verificables.</li>
+                <li><strong>SLH-DSA (anteriormente SPHINCS+):</strong> Algoritmo de respaldo para firmas digitales basado en funciones hash.</li>
+            </ul>
+
+            <img th:src="@{/imagenes/img3.webp}" alt="Infraestructura de red y ciberseguridad">
+
+            <h3>¿Qué es la agilidad criptográfica?</h3>
+            <p>Las empresas y gobiernos están implementando sistemas híbridos (combinando cifrado clásico y postcuántico) para evitar el riesgo de <em>"cosechar ahora, descifrar después"</em>, donde los atacantes almacenan datos cifrados hoy esperando tener un ordenador cuántico en el futuro para leerlos.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Ejercicio 056_SpringBootWEB</p>
+    </footer>
+
+</body>
+</html>
