@@ -1,4 +1,4 @@
-package com.carrefour.SpringBootWEB;
+package com.carrefour.Proyectofinalmodulo3;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

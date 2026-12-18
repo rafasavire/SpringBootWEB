@@ -1,4 +1,4 @@
-package com.carrefour.SpringBootWEB.controller;
+package com.carrefour.Proyectofinalmodulo3.controller;
 
 import org.jspecify.annotations.Nullable;
 

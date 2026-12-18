@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.carrefour</groupId>
-	<artifactId>SpringBootWEB</artifactId>
+	<artifactId>Proyectofinalmodulo3</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
